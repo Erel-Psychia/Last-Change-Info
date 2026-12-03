@@ -9,3 +9,6 @@ Ensured that the learn game sounds option in the main menu is removed, since it 
 Moved used a screen reader while speaking to the speech settings menu.
 Added a new item in the speech settings menu called voice spelling rate. When using the computer voice, pressing shift plus space will use the spelling rate instead of the normal voice rate.
 
+Wonderscape; V0.6.9.5 no magic; https://drive.google.com/file/d/1xLnqGGNQgpWmkxKkLOFr5_euIZ6eOw7L/view?usp=sharing
+12 days to update.
+
